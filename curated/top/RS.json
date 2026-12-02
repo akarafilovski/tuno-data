@@ -8,21 +8,17 @@
    "category": "music",
    "stream": {
     "url": "https://naxi128ssl.streaming.rs:9152/;stream.nsv",
-    "format": "icecast"
+    "format": "progressive",
+    "referer": "https://www.naxi.rs/"
    },
    "rank": 1,
    "replaces": [
     "https://naxi128ssl.streaming.rs:9152/;stream.nsv",
-    "https://naxi64ssl.streaming.rs:9162/;",
-    "https://naxidigital-90s128ssl.streaming.rs:8282/;stream.nsv"
+    "https://naxi64ssl.streaming.rs:9162/;"
    ],
    "fallbackStreams": [
     {
      "url": "https://naxi64ssl.streaming.rs:9162/;",
-     "format": "icecast"
-    },
-    {
-     "url": "https://naxidigital-90s128ssl.streaming.rs:8282/;stream.nsv",
      "format": "icecast"
     }
    ],
