@@ -12,6 +12,10 @@ Run it locally: `pip install requests` then `python build_radio.py HR RS SI` (or
 
 The station data comes from the community directory at radio-browser.info. Station names and logos belong to the stations.
 
+## Search index
+
+`build_search_index.py` writes `search/index.json` from the finished radio and TV files: one compact array of `[id, name, country, "r" or "t", logoUrl]` for every station of every country, so the app can search all countries without loading each catalog. Run it after the catalog files change: `python build_search_index.py`. It only reads the catalog files.
+
 ## News
 
 `build_news.py` writes `news/<CC>.json` (`{"headlines":[...]}`, the TUNO `NewsResponse` shape) from public RSS feeds: hand-picked feeds in `news_feeds.json` (HR, BA, ME, AL, PT, DK), then Yahoo News and Google News editions (`news_editions.json`, ported from the TUNO server), and time.mk for MK. A GitHub Action (`news.yml`) refreshes it every 4 hours. Headlines link to the publishers' own articles; this repo stores only title, source, link, time and thumbnail URL.
