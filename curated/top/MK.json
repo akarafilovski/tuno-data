@@ -537,6 +537,91 @@
    "replaces": [
     "https://stilradio.com/stream/stilmkdnarodna.php"
    ]
+  },
+  {
+   "id": "tuno:top_mk_caffeantenna",
+   "name": "Caffe Antenna",
+   "type": "radio",
+   "country": "MK",
+   "category": "music",
+   "stream": {
+    "url": "https://antenna5stream.neotel.mk/chillout32",
+    "format": "icecast"
+   },
+   "rank": 31,
+   "replaces": [
+    "https://antenna5stream.neotel.mk/chillout32"
+   ],
+   "website": "http://www.antenna5.com.mk/InternetChannels.html",
+   "logoUrl": "https://antenna5.com.mk/Images/Channels/OS6699logoA740.png"
+  },
+  {
+   "id": "tuno:top_mk_danceantenna",
+   "name": "Dance Antenna",
+   "type": "radio",
+   "country": "MK",
+   "category": "music",
+   "stream": {
+    "url": "https://antenna5stream.neotel.mk/dancehits32",
+    "format": "icecast"
+   },
+   "rank": 32,
+   "replaces": [
+    "https://antenna5stream.neotel.mk/dancehits32"
+   ],
+   "website": "http://www.antenna5.com.mk/InternetChannels.html",
+   "logoUrl": "https://antenna5.com.mk/Images/Channels/OS5685logoA740.png"
+  },
+  {
+   "id": "tuno:top_mk_loveantenna",
+   "name": "Love Antenna",
+   "type": "radio",
+   "country": "MK",
+   "category": "music",
+   "stream": {
+    "url": "https://antenna5stream.neotel.mk/lovesongs32",
+    "format": "icecast"
+   },
+   "rank": 33,
+   "replaces": [
+    "https://antenna5stream.neotel.mk/lovesongs32"
+   ],
+   "website": "http://www.antenna5.com.mk/InternetChannels.html",
+   "logoUrl": "https://antenna5.com.mk/Images/Channels/OS7580logoA740.png"
+  },
+  {
+   "id": "tuno:top_mk_partyantenna",
+   "name": "Party Antenna",
+   "type": "radio",
+   "country": "MK",
+   "category": "music",
+   "stream": {
+    "url": "https://antenna5stream.neotel.mk/goldenhits32",
+    "format": "icecast"
+   },
+   "rank": 34,
+   "replaces": [
+    "https://antenna5stream.neotel.mk/goldenhits32"
+   ],
+   "website": "http://www.antenna5.com.mk/InternetChannels.html",
+   "logoUrl": "https://antenna5.com.mk/Images/Channels/OS3401logoA740.png"
+  },
+  {
+   "id": "tuno:top_mk_x-massantenna",
+   "name": "X-Mass Antenna",
+   "type": "radio",
+   "country": "MK",
+   "category": "music",
+   "stream": {
+    "url": "https://antenna5stream.neotel.mk/christmas32",
+    "format": "icecast"
+   },
+   "rank": 35,
+   "replaces": [
+    "https://antenna5stream.neotel.mk/christmas32"
+   ],
+   "website": "http://www.antenna5.com.mk/InternetChannels.html",
+   "logoUrl": "https://antenna5.com.mk/Images/Channels/OS4896logoA740.png"
   }
  ]
 }
