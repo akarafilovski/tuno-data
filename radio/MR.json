@@ -1,1 +1,1 @@
-{"stations":[],"minSupportedVersion":1}
+{"stations":[{"id":"radiobrowser:0355eefc-53de-49e0-a302-9157c937e249","name":"Radio Mauritanie","type":"radio","country":"MR","category":"music","stream":{"url":"https://ec6.yesstreaming.net:2760/stream","format":"icecast"},"logoUrl":"https://ui-avatars.com/api/?name=Radio+Mauritanie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true","region":"Mauritania"}],"minSupportedVersion":1}
