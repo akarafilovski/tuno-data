@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T09:51:11Z",
+ "generatedAt": "2026-12-18T09:36:44Z",
  "countries": [
   {
    "code": "AD",
@@ -109,7 +109,7 @@
   {
    "code": "BG",
    "name": "Bulgaria",
-   "stations": 279
+   "stations": 277
   },
   {
    "code": "BH",
@@ -474,7 +474,7 @@
   {
    "code": "HU",
    "name": "Hungary",
-   "stations": 286
+   "stations": 284
   },
   {
    "code": "ID",
@@ -904,7 +904,7 @@
   {
    "code": "RO",
    "name": "Romania",
-   "stations": 279
+   "stations": 281
   },
   {
    "code": "RS",
@@ -1079,7 +1079,7 @@
   {
    "code": "TR",
    "name": "Türkiye",
-   "stations": 287
+   "stations": 290
   },
   {
    "code": "TT",
