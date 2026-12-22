@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T10:34:52Z",
+ "generatedAt": "2026-12-22T10:13:03Z",
  "countries": [
   {
    "code": "AD",
@@ -429,7 +429,7 @@
   {
    "code": "GR",
    "name": "Greece",
-   "stations": 289
+   "stations": 285
   },
   {
    "code": "GT",
@@ -464,7 +464,7 @@
   {
    "code": "HR",
    "name": "Croatia",
-   "stations": 192
+   "stations": 193
   },
   {
    "code": "HT",
@@ -794,7 +794,7 @@
   {
    "code": "NL",
    "name": "The Netherlands",
-   "stations": 288
+   "stations": 290
   },
   {
    "code": "NO",
@@ -904,12 +904,12 @@
   {
    "code": "RO",
    "name": "Romania",
-   "stations": 278
+   "stations": 286
   },
   {
    "code": "RS",
    "name": "Serbia",
-   "stations": 257
+   "stations": 258
   },
   {
    "code": "RU",
