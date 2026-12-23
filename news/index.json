@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:37:25Z",
+ "generatedAt": "2026-12-23T19:07:17Z",
  "countries": [
   {
    "code": "AE",
@@ -63,7 +63,7 @@
   },
   {
    "code": "DK",
-   "headlines": 16
+   "headlines": 17
   },
   {
    "code": "EG",
@@ -231,7 +231,7 @@
   },
   {
    "code": "US",
-   "headlines": 13
+   "headlines": 11
   },
   {
    "code": "VN",
