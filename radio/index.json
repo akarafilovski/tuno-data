@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T10:32:39Z",
+ "generatedAt": "2026-12-26T09:58:09Z",
  "countries": [
   {
    "code": "AD",
@@ -84,7 +84,7 @@
   {
    "code": "BA",
    "name": "Bosnia And Herzegovina",
-   "stations": 156
+   "stations": 155
   },
   {
    "code": "BB",
@@ -109,7 +109,7 @@
   {
    "code": "BG",
    "name": "Bulgaria",
-   "stations": 280
+   "stations": 278
   },
   {
    "code": "BH",
@@ -429,7 +429,7 @@
   {
    "code": "GR",
    "name": "Greece",
-   "stations": 287
+   "stations": 282
   },
   {
    "code": "GT",
@@ -464,7 +464,7 @@
   {
    "code": "HR",
    "name": "Croatia",
-   "stations": 196
+   "stations": 197
   },
   {
    "code": "HT",
@@ -474,7 +474,7 @@
   {
    "code": "HU",
    "name": "Hungary",
-   "stations": 281
+   "stations": 283
   },
   {
    "code": "ID",
@@ -674,7 +674,7 @@
   {
    "code": "ME",
    "name": "Montenegro",
-   "stations": 52
+   "stations": 51
   },
   {
    "code": "MF",
@@ -794,7 +794,7 @@
   {
    "code": "NL",
    "name": "The Netherlands",
-   "stations": 291
+   "stations": 293
   },
   {
    "code": "NO",
@@ -909,7 +909,7 @@
   {
    "code": "RS",
    "name": "Serbia",
-   "stations": 251
+   "stations": 260
   },
   {
    "code": "RU",
@@ -1079,7 +1079,7 @@
   {
    "code": "TR",
    "name": "Türkiye",
-   "stations": 285
+   "stations": 288
   },
   {
    "code": "TT",
