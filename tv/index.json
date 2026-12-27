@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T08:26:16Z",
+ "generatedAt": "2026-12-27T09:13:57Z",
  "countries": [
   {
    "code": "AD",
@@ -9,12 +9,12 @@
   {
    "code": "AE",
    "name": "United Arab Emirates",
-   "stations": 58
+   "stations": 66
   },
   {
    "code": "AF",
    "name": "Afghanistan",
-   "stations": 8
+   "stations": 7
   },
   {
    "code": "AG",
@@ -39,22 +39,22 @@
   {
    "code": "AR",
    "name": "Argentina",
-   "stations": 146
+   "stations": 142
   },
   {
    "code": "AT",
    "name": "Austria",
-   "stations": 29
+   "stations": 30
   },
   {
    "code": "AU",
    "name": "Australia",
-   "stations": 32
+   "stations": 28
   },
   {
    "code": "AW",
    "name": "Aruba",
-   "stations": 10
+   "stations": 9
   },
   {
    "code": "AZ",
@@ -74,7 +74,7 @@
   {
    "code": "BD",
    "name": "Bangladesh",
-   "stations": 17
+   "stations": 15
   },
   {
    "code": "BE",
@@ -89,7 +89,7 @@
   {
    "code": "BG",
    "name": "Bulgaria",
-   "stations": 69
+   "stations": 71
   },
   {
    "code": "BH",
@@ -114,7 +114,7 @@
   {
    "code": "BO",
    "name": "Bolivia",
-   "stations": 65
+   "stations": 63
   },
   {
    "code": "BQ",
@@ -124,7 +124,7 @@
   {
    "code": "BR",
    "name": "Brazil",
-   "stations": 226
+   "stations": 209
   },
   {
    "code": "BS",
@@ -149,7 +149,7 @@
   {
    "code": "CD",
    "name": "Democratic Republic of the Congo",
-   "stations": 13
+   "stations": 15
   },
   {
    "code": "CG",
@@ -159,7 +159,7 @@
   {
    "code": "CH",
    "name": "Switzerland",
-   "stations": 30
+   "stations": 32
   },
   {
    "code": "CI",
@@ -169,7 +169,7 @@
   {
    "code": "CL",
    "name": "Chile",
-   "stations": 169
+   "stations": 174
   },
   {
    "code": "CM",
@@ -179,7 +179,7 @@
   {
    "code": "CN",
    "name": "China",
-   "stations": 143
+   "stations": 144
   },
   {
    "code": "CO",
@@ -214,12 +214,12 @@
   {
    "code": "CZ",
    "name": "Czech Republic",
-   "stations": 82
+   "stations": 81
   },
   {
    "code": "DE",
    "name": "Germany",
-   "stations": 282
+   "stations": 272
   },
   {
    "code": "DK",
@@ -229,27 +229,27 @@
   {
    "code": "DO",
    "name": "Dominican Republic",
-   "stations": 215
+   "stations": 206
   },
   {
    "code": "DZ",
    "name": "Algeria",
-   "stations": 13
+   "stations": 15
   },
   {
    "code": "EC",
    "name": "Ecuador",
-   "stations": 65
+   "stations": 60
   },
   {
    "code": "EE",
    "name": "Estonia",
-   "stations": 17
+   "stations": 16
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "stations": 26
+   "stations": 29
   },
   {
    "code": "EH",
@@ -264,7 +264,7 @@
   {
    "code": "ES",
    "name": "Spain",
-   "stations": 237
+   "stations": 249
   },
   {
    "code": "ET",
@@ -279,12 +279,12 @@
   {
    "code": "FR",
    "name": "France",
-   "stations": 207
+   "stations": 208
   },
   {
    "code": "GE",
    "name": "Georgia",
-   "stations": 15
+   "stations": 12
   },
   {
    "code": "GF",
@@ -294,7 +294,7 @@
   {
    "code": "GH",
    "name": "Ghana",
-   "stations": 7
+   "stations": 8
   },
   {
    "code": "GM",
@@ -304,12 +304,12 @@
   {
    "code": "GN",
    "name": "Guinea",
-   "stations": 5
+   "stations": 6
   },
   {
    "code": "GP",
    "name": "Guadeloupe",
-   "stations": 5
+   "stations": 4
   },
   {
    "code": "GQ",
@@ -319,12 +319,12 @@
   {
    "code": "GR",
    "name": "Greece",
-   "stations": 67
+   "stations": 66
   },
   {
    "code": "GT",
    "name": "Guatemala",
-   "stations": 29
+   "stations": 36
   },
   {
    "code": "GU",
@@ -359,17 +359,17 @@
   {
    "code": "HU",
    "name": "Hungary",
-   "stations": 131
+   "stations": 133
   },
   {
    "code": "ID",
    "name": "Indonesia",
-   "stations": 89
+   "stations": 85
   },
   {
    "code": "IE",
    "name": "Ireland",
-   "stations": 12
+   "stations": 15
   },
   {
    "code": "IL",
@@ -379,7 +379,7 @@
   {
    "code": "IN",
    "name": "India",
-   "stations": 287
+   "stations": 290
   },
   {
    "code": "IQ",
@@ -389,7 +389,7 @@
   {
    "code": "IR",
    "name": "Iran",
-   "stations": 42
+   "stations": 63
   },
   {
    "code": "IS",
@@ -399,7 +399,7 @@
   {
    "code": "IT",
    "name": "Italy",
-   "stations": 261
+   "stations": 264
   },
   {
    "code": "JM",
@@ -409,17 +409,17 @@
   {
    "code": "JO",
    "name": "Jordan",
-   "stations": 17
+   "stations": 16
   },
   {
    "code": "JP",
    "name": "Japan",
-   "stations": 19
+   "stations": 17
   },
   {
    "code": "KE",
    "name": "Kenya",
-   "stations": 11
+   "stations": 9
   },
   {
    "code": "KG",
@@ -429,7 +429,7 @@
   {
    "code": "KH",
    "name": "Cambodia",
-   "stations": 21
+   "stations": 22
   },
   {
    "code": "KN",
@@ -444,7 +444,7 @@
   {
    "code": "KR",
    "name": "South Korea",
-   "stations": 64
+   "stations": 65
   },
   {
    "code": "KW",
@@ -454,7 +454,7 @@
   {
    "code": "KZ",
    "name": "Kazakhstan",
-   "stations": 30
+   "stations": 17
   },
   {
    "code": "LA",
@@ -464,7 +464,7 @@
   {
    "code": "LB",
    "name": "Lebanon",
-   "stations": 24
+   "stations": 25
   },
   {
    "code": "LC",
@@ -474,12 +474,12 @@
   {
    "code": "LK",
    "name": "Sri Lanka",
-   "stations": 16
+   "stations": 15
   },
   {
    "code": "LT",
    "name": "Lithuania",
-   "stations": 9
+   "stations": 8
   },
   {
    "code": "LU",
@@ -499,7 +499,7 @@
   {
    "code": "MA",
    "name": "Morocco",
-   "stations": 8
+   "stations": 13
   },
   {
    "code": "MC",
@@ -529,7 +529,7 @@
   {
    "code": "MM",
    "name": "Myanmar",
-   "stations": 14
+   "stations": 15
   },
   {
    "code": "MN",
@@ -539,12 +539,12 @@
   {
    "code": "MO",
    "name": "Macao",
-   "stations": 7
+   "stations": 6
   },
   {
    "code": "MQ",
    "name": "Martinique",
-   "stations": 5
+   "stations": 6
   },
   {
    "code": "MR",
@@ -559,7 +559,7 @@
   {
    "code": "MV",
    "name": "Maldives",
-   "stations": 7
+   "stations": 6
   },
   {
    "code": "MW",
@@ -569,12 +569,12 @@
   {
    "code": "MX",
    "name": "Mexico",
-   "stations": 135
+   "stations": 134
   },
   {
    "code": "MY",
    "name": "Malaysia",
-   "stations": 7
+   "stations": 5
   },
   {
    "code": "MZ",
@@ -604,22 +604,22 @@
   {
    "code": "NI",
    "name": "Nicaragua",
-   "stations": 11
+   "stations": 10
   },
   {
    "code": "NL",
    "name": "Netherlands",
-   "stations": 133
+   "stations": 136
   },
   {
    "code": "NO",
    "name": "Norway",
-   "stations": 10
+   "stations": 11
   },
   {
    "code": "NP",
    "name": "Nepal",
-   "stations": 6
+   "stations": 9
   },
   {
    "code": "NZ",
@@ -634,12 +634,12 @@
   {
    "code": "PA",
    "name": "Panama",
-   "stations": 20
+   "stations": 19
   },
   {
    "code": "PE",
    "name": "Peru",
-   "stations": 145
+   "stations": 143
   },
   {
    "code": "PG",
@@ -649,37 +649,37 @@
   {
    "code": "PH",
    "name": "Philippines",
-   "stations": 12
+   "stations": 14
   },
   {
    "code": "PK",
    "name": "Pakistan",
-   "stations": 75
+   "stations": 77
   },
   {
    "code": "PL",
    "name": "Poland",
-   "stations": 115
+   "stations": 111
   },
   {
    "code": "PR",
    "name": "Puerto Rico",
-   "stations": 24
+   "stations": 22
   },
   {
    "code": "PS",
    "name": "Palestine",
-   "stations": 18
+   "stations": 17
   },
   {
    "code": "PT",
    "name": "Portugal",
-   "stations": 54
+   "stations": 55
   },
   {
    "code": "PY",
    "name": "Paraguay",
-   "stations": 40
+   "stations": 46
   },
   {
    "code": "QA",
@@ -689,22 +689,22 @@
   {
    "code": "RO",
    "name": "Romania",
-   "stations": 194
+   "stations": 198
   },
   {
    "code": "RS",
    "name": "Serbia",
-   "stations": 31
+   "stations": 33
   },
   {
    "code": "RU",
    "name": "Russia",
-   "stations": 282
+   "stations": 277
   },
   {
    "code": "RW",
    "name": "Rwanda",
-   "stations": 7
+   "stations": 6
   },
   {
    "code": "SA",
@@ -719,12 +719,12 @@
   {
    "code": "SE",
    "name": "Sweden",
-   "stations": 163
+   "stations": 173
   },
   {
    "code": "SG",
    "name": "Singapore",
-   "stations": 20
+   "stations": 18
   },
   {
    "code": "SI",
@@ -734,7 +734,7 @@
   {
    "code": "SK",
    "name": "Slovakia",
-   "stations": 46
+   "stations": 45
   },
   {
    "code": "SL",
@@ -749,12 +749,12 @@
   {
    "code": "SN",
    "name": "Senegal",
-   "stations": 7
+   "stations": 9
   },
   {
    "code": "SO",
    "name": "Somalia",
-   "stations": 8
+   "stations": 7
   },
   {
    "code": "SR",
@@ -769,7 +769,7 @@
   {
    "code": "SV",
    "name": "El Salvador",
-   "stations": 25
+   "stations": 24
   },
   {
    "code": "SX",
@@ -794,7 +794,7 @@
   {
    "code": "TH",
    "name": "Thailand",
-   "stations": 65
+   "stations": 66
   },
   {
    "code": "TJ",
@@ -809,7 +809,7 @@
   {
    "code": "TN",
    "name": "Tunisia",
-   "stations": 9
+   "stations": 11
   },
   {
    "code": "TR",
@@ -824,7 +824,7 @@
   {
    "code": "TW",
    "name": "Taiwan",
-   "stations": 17
+   "stations": 18
   },
   {
    "code": "TZ",
@@ -834,27 +834,27 @@
   {
    "code": "UA",
    "name": "Ukraine",
-   "stations": 97
+   "stations": 99
   },
   {
    "code": "UG",
    "name": "Uganda",
-   "stations": 21
+   "stations": 20
   },
   {
    "code": "UK",
    "name": "United Kingdom",
-   "stations": 179
+   "stations": 185
   },
   {
    "code": "US",
    "name": "United States",
-   "stations": 285
+   "stations": 286
   },
   {
    "code": "UY",
    "name": "Uruguay",
-   "stations": 10
+   "stations": 8
   },
   {
    "code": "UZ",
@@ -869,7 +869,7 @@
   {
    "code": "VE",
    "name": "Venezuela",
-   "stations": 65
+   "stations": 63
   },
   {
    "code": "VG",
@@ -879,7 +879,7 @@
   {
    "code": "VN",
    "name": "Vietnam",
-   "stations": 92
+   "stations": 81
   },
   {
    "code": "XK",
